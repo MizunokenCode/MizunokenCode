@@ -20,3 +20,6 @@ im a beginner tha just started to learn programming
 
 
 [![Boot.dev Learn Linux certificate](https://api.boot.dev/v1/static/certificate/39911a9b-67de-4907-8f9c-153f9575a0ea)](https://www.boot.dev/certificates/39911a9b-67de-4907-8f9c-153f9575a0ea)
+
+
+[![Boot.dev Build a BookBot in Python certificate](https://api.boot.dev/v1/static/certificate/34119aef-eb8d-41fe-911a-c603ea94ccf2)](https://www.boot.dev/certificates/34119aef-eb8d-41fe-911a-c603ea94ccf2)
