@@ -17,3 +17,6 @@ Here are some ideas to get you started:
 -->
 im a beginner tha just started to learn programming
 [![Boot.dev Introduction to Python Course certificate](https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/16711070-d6c1-4050-ab35-7fbc63cb6daa.jpeg?v=1794761471)](https://www.boot.dev/certificates/16711070-d6c1-4050-ab35-7fbc63cb6daa)
+
+
+[![Boot.dev Learn Linux certificate](https://api.boot.dev/v1/static/certificate/39911a9b-67de-4907-8f9c-153f9575a0ea)](https://www.boot.dev/certificates/39911a9b-67de-4907-8f9c-153f9575a0ea)
