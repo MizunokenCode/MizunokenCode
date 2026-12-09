@@ -24,3 +24,6 @@ im a beginner that just started to learn programming on Boot.dev
 
 
 [![Boot.dev Build a BookBot in Python certificate](https://api.boot.dev/v1/static/certificate/34119aef-eb8d-41fe-911a-c603ea94ccf2)](https://www.boot.dev/certificates/34119aef-eb8d-41fe-911a-c603ea94ccf2)
+
+
+[![Boot.dev Learn Git certificate](https://api.boot.dev/v1/static/certificate/440ed0af-31ea-4942-8437-4a01dd3fa972)](https://www.boot.dev/certificates/440ed0af-31ea-4942-8437-4a01dd3fa972)
