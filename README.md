@@ -29,3 +29,5 @@ im a beginner that just started to learn programming on Boot.dev
 [![Boot.dev Learn Git certificate](https://api.boot.dev/v1/static/certificate/440ed0af-31ea-4942-8437-4a01dd3fa972)](https://www.boot.dev/certificates/440ed0af-31ea-4942-8437-4a01dd3fa972)
 
 [![Boot.dev Learn Object Oriented Programming in Python certificate](https://api.boot.dev/v1/static/certificate/1f6d330c-fa65-42d0-a876-c4cef944c528)](https://www.boot.dev/certificates/1f6d330c-fa65-42d0-a876-c4cef944c528)
+
+[![Boot.dev Build Asteroids using Python and Pygame certificate](https://api.boot.dev/v1/static/certificate/e03ace7f-987d-4c90-82f2-52d8a1e1639f)](https://www.boot.dev/certificates/e03ace7f-987d-4c90-82f2-52d8a1e1639f)
