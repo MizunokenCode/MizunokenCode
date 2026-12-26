@@ -31,3 +31,7 @@ im a beginner that just started to learn programming on Boot.dev
 [![Boot.dev Learn Object Oriented Programming in Python certificate](https://api.boot.dev/v1/static/certificate/1f6d330c-fa65-42d0-a876-c4cef944c528)](https://www.boot.dev/certificates/1f6d330c-fa65-42d0-a876-c4cef944c528)
 
 [![Boot.dev Build Asteroids using Python and Pygame certificate](https://api.boot.dev/v1/static/certificate/e03ace7f-987d-4c90-82f2-52d8a1e1639f)](https://www.boot.dev/certificates/e03ace7f-987d-4c90-82f2-52d8a1e1639f)
+
+[![Boot.dev First Personal Project certificate](https://api.boot.dev/v1/static/certificate/dc6adc19-16f4-48d0-9e97-06056b3e6750)](https://www.boot.dev/certificates/dc6adc19-16f4-48d0-9e97-06056b3e6750)
+
+project in question: https://github.com/MizunokenCode/PDF_eBook_to_mp3
